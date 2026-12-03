@@ -106,8 +106,8 @@ export default function Home() {
                   href={`#${link.id}`}
                   onClick={(e) => scrollToSection(e, link.id)}
                   className={`transition-colors py-1 relative ${isActive
-                      ? "text-teal-400 font-semibold"
-                      : "text-zinc-400 hover:text-zinc-200 font-medium"
+                    ? "text-teal-400 font-semibold"
+                    : "text-zinc-400 hover:text-zinc-200 font-medium"
                     }`}
                 >
                   {link.name}
@@ -199,8 +199,8 @@ export default function Home() {
                     href={`#${link.id}`}
                     onClick={(e) => scrollToSection(e, link.id)}
                     className={`px-4 py-3 rounded-lg text-sm font-medium transition-colors flex items-center justify-between ${isActive
-                        ? "bg-teal-400/10 text-teal-400 font-semibold border-l-2 border-teal-400"
-                        : "text-zinc-300 hover:bg-zinc-800/60 hover:text-white"
+                      ? "bg-teal-400/10 text-teal-400 font-semibold border-l-2 border-teal-400"
+                      : "text-zinc-300 hover:bg-zinc-800/60 hover:text-white"
                       }`}
                   >
                     <span>{link.name}</span>
@@ -305,10 +305,10 @@ export default function Home() {
 
           <div className="bg-[#111726]/80 border border-zinc-800/90 rounded-2xl p-6 sm:p-8 space-y-5 hover:border-zinc-700/80 transition-colors">
             <div className="text-xs font-mono text-zinc-400 tracking-wider">
-              PROJECT NAME · YEAR
+              GoSAfe · 2026
             </div>
 
-            <h3 className="text-xl font-bold text-white">Project name</h3>
+            <h3 className="text-xl font-bold text-white">GoSafe</h3>
 
             <p className="text-zinc-400 text-sm sm:text-base leading-relaxed">
               Everything you need to know is on github for now
